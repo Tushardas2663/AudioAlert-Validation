@@ -40,7 +40,7 @@ Place the extracted folders inside a `./data/` directory at the root of this rep
 
 1. **Clone the repository and install dependencies:**
    ```bash
-   git clone https://github.com/<your-username>/AudioAlert-Validation.git
+   git clone https://github.com/Tushardas2663/AudioAlert-Validation.git
    cd AudioAlert-Validation
    pip install -r requirements.txt
    ```
